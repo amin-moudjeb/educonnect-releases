@@ -1,0 +1,11 @@
+{
+  "latest": {
+    "version": "2.2.0",
+    "versionCode": 2200,
+    "minSupported": "2.2.0",
+    "mandatory": false,
+    "date": "2026-11-12",
+    "changes": { "en": [], "fr": [], "ar": [] },
+    "apks": {}
+  }
+}
