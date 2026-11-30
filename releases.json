@@ -1,11 +1,53 @@
 {
   "latest": {
-    "version": "2.2.0",
-    "versionCode": 2200,
+    "version": "2.3.1",
+    "versionCode": 2301,
     "minSupported": "2.2.0",
     "mandatory": false,
-    "date": "2026-11-12",
-    "changes": { "en": [], "fr": [], "ar": [] },
-    "apks": {}
+    "date": "2026-11-30",
+    "changes": {
+      "en": [
+        "Smaller app download, one file per phone type",
+        "Voice messages: clearer sound, pause, listen back, trim and carry on",
+        "Glass input bar that messages scroll behind (Android 13+)",
+        "Chats follow the keyboard smoothly",
+        "Optional in-chat sounds (Notifications)",
+        "Quicker screen slides and smoother menus",
+        "Messages fade away when deleted",
+        "Fixes: replying again after closing a reply, sharing into the app"
+      ],
+      "fr": [
+        "Téléchargement plus léger, un fichier par type de téléphone",
+        "Messages vocaux : son plus clair, pause, réécoute, coupe et reprise",
+        "Barre de saisie en verre, les messages défilent derrière (Android 13+)",
+        "Les discussions suivent le clavier en douceur",
+        "Sons dans les discussions, en option (Notifications)",
+        "Transitions d'écran plus rapides, menus plus fluides",
+        "Les messages supprimés s'effacent en douceur",
+        "Corrections : répondre à nouveau après avoir fermé une réponse, partage vers l'app"
+      ],
+      "ar": [
+        "تنزيل أصغر، ملف واحد لكل نوع هاتف",
+        "الرسائل الصوتية: صوت أوضح، إيقاف مؤقت، استماع، قص ومتابعة التسجيل",
+        "شريط كتابة زجاجي تمر الرسائل خلفه (أندرويد 13 فأعلى)",
+        "المحادثات تتحرك بسلاسة مع لوحة المفاتيح",
+        "أصوات داخل المحادثة، اختيارية (الإشعارات)",
+        "انتقال أسرع بين الشاشات وقوائم أكثر سلاسة",
+        "الرسائل المحذوفة تختفي بهدوء",
+        "إصلاحات: الرد مجددًا بعد إغلاق رد، المشاركة إلى التطبيق"
+      ]
+    },
+    "apks": {
+      "arm64-v8a": {
+        "url": "https://github.com/amin-moudjeb/educonnect-releases/releases/download/v2.3.1/educonnect-2.3.1-arm64-v8a.apk",
+        "size": 69617939,
+        "sha256": "247be12aba717b1ba07e215fe8aadc1d02b93c1a8e9b99c77929734256ce622d"
+      },
+      "armeabi-v7a": {
+        "url": "https://github.com/amin-moudjeb/educonnect-releases/releases/download/v2.3.1/educonnect-2.3.1-armeabi-v7a.apk",
+        "size": 54248777,
+        "sha256": "bcdeeee3c8af84fdbd009c58e7e129d0a707ddf02540bf39b8d6abc670e41cd4"
+      }
+    }
   }
 }
