@@ -1,52 +1,37 @@
 {
   "latest": {
-    "version": "2.3.1",
-    "versionCode": 2301,
+    "version": "2.4.0",
+    "versionCode": 2400,
     "minSupported": "2.2.0",
     "mandatory": false,
-    "date": "2026-11-30",
+    "date": "2026-12-21",
     "changes": {
       "en": [
-        "Smaller app download, one file per phone type",
-        "Voice messages: clearer sound, pause, listen back, trim and carry on",
-        "Glass input bar that messages scroll behind (Android 13+)",
-        "Chats follow the keyboard smoothly",
-        "Optional in-chat sounds (Notifications)",
-        "Quicker screen slides and smoother menus",
-        "Messages fade away when deleted",
-        "Fixes: replying again after closing a reply, sharing into the app"
+        "Smoother chat scrolling, keyboard transitions, and message animations.",
+        "Optional encrypted storage for chat history, search, and offline media.",
+        "More reliable timing for app lock on Android."
       ],
       "fr": [
-        "Téléchargement plus léger, un fichier par type de téléphone",
-        "Messages vocaux : son plus clair, pause, réécoute, coupe et reprise",
-        "Barre de saisie en verre, les messages défilent derrière (Android 13+)",
-        "Les discussions suivent le clavier en douceur",
-        "Sons dans les discussions, en option (Notifications)",
-        "Transitions d'écran plus rapides, menus plus fluides",
-        "Les messages supprimés s'effacent en douceur",
-        "Corrections : répondre à nouveau après avoir fermé une réponse, partage vers l'app"
+        "Défilement des discussions, transitions du clavier et animations des messages plus fluides.",
+        "Stockage chiffré facultatif pour l’historique des discussions, la recherche et les médias hors ligne.",
+        "Minuterie de verrouillage de l’application plus fiable sur Android."
       ],
       "ar": [
-        "تنزيل أصغر، ملف واحد لكل نوع هاتف",
-        "الرسائل الصوتية: صوت أوضح، إيقاف مؤقت، استماع، قص ومتابعة التسجيل",
-        "شريط كتابة زجاجي تمر الرسائل خلفه (أندرويد 13 فأعلى)",
-        "المحادثات تتحرك بسلاسة مع لوحة المفاتيح",
-        "أصوات داخل المحادثة، اختيارية (الإشعارات)",
-        "انتقال أسرع بين الشاشات وقوائم أكثر سلاسة",
-        "الرسائل المحذوفة تختفي بهدوء",
-        "إصلاحات: الرد مجددًا بعد إغلاق رد، المشاركة إلى التطبيق"
+        "تمرير أكثر سلاسة في المحادثات وتحسين انتقالات لوحة المفاتيح وحركة الرسائل.",
+        "تخزين مشفّر اختياري لسجل المحادثات والبحث والوسائط بلا اتصال.",
+        "توقيت أكثر موثوقية لقفل التطبيق على أندرويد."
       ]
     },
     "apks": {
       "arm64-v8a": {
-        "url": "https://github.com/amin-moudjeb/educonnect-releases/releases/download/v2.3.1/educonnect-2.3.1-arm64-v8a.apk",
-        "size": 69617939,
-        "sha256": "247be12aba717b1ba07e215fe8aadc1d02b93c1a8e9b99c77929734256ce622d"
+        "url": "https://github.com/amin-moudjeb/educonnect-releases/releases/download/v2.4.0/educonnect-2.4.0-arm64-v8a.apk",
+        "size": 117834931,
+        "sha256": "56cb72638bb7f95ee0d757ad198cab184944658dd6408935af8291c00a10ac3b"
       },
       "armeabi-v7a": {
-        "url": "https://github.com/amin-moudjeb/educonnect-releases/releases/download/v2.3.1/educonnect-2.3.1-armeabi-v7a.apk",
-        "size": 54248777,
-        "sha256": "bcdeeee3c8af84fdbd009c58e7e129d0a707ddf02540bf39b8d6abc670e41cd4"
+        "url": "https://github.com/amin-moudjeb/educonnect-releases/releases/download/v2.4.0/educonnect-2.4.0-armeabi-v7a.apk",
+        "size": 117834931,
+        "sha256": "56cb72638bb7f95ee0d757ad198cab184944658dd6408935af8291c00a10ac3b"
       }
     }
   }
