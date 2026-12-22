@@ -1,37 +1,43 @@
 {
   "latest": {
-    "version": "2.4.0",
-    "versionCode": 2400,
+    "version": "2.4.1",
+    "versionCode": 2401,
     "minSupported": "2.2.0",
     "mandatory": false,
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "changes": {
       "en": [
-        "Smoother chat scrolling, keyboard transitions, and message animations.",
-        "Optional encrypted storage for chat history, search, and offline media.",
-        "More reliable timing for app lock on Android."
+        "Closing a screen no longer flashes blank",
+        "Chat info keeps its top bar after you visit its Timetable",
+        "Search results open on the right message and stay there",
+        "Sending, replying and Undo are smoother with the keyboard open",
+        "More room for saved chats on your phone"
       ],
       "fr": [
-        "Défilement des discussions, transitions du clavier et animations des messages plus fluides.",
-        "Stockage chiffré facultatif pour l’historique des discussions, la recherche et les médias hors ligne.",
-        "Minuterie de verrouillage de l’application plus fiable sur Android."
+        "Fermer un écran n'affiche plus de page blanche",
+        "Les infos du chat gardent leur barre du haut après l'emploi du temps",
+        "Les résultats de recherche s'ouvrent sur le bon message et y restent",
+        "Envoyer, répondre et annuler sont plus fluides avec le clavier ouvert",
+        "Plus de place pour les chats enregistrés sur le téléphone"
       ],
       "ar": [
-        "تمرير أكثر سلاسة في المحادثات وتحسين انتقالات لوحة المفاتيح وحركة الرسائل.",
-        "تخزين مشفّر اختياري لسجل المحادثات والبحث والوسائط بلا اتصال.",
-        "توقيت أكثر موثوقية لقفل التطبيق على أندرويد."
+        "لم تعد الشاشة تظهر فارغة عند إغلاقها",
+        "يبقى الشريط العلوي في معلومات المحادثة بعد فتح الجدول",
+        "نتائج البحث تفتح على الرسالة الصحيحة وتبقى عليها",
+        "الإرسال والرد والتراجع أكثر سلاسة مع لوحة المفاتيح",
+        "مساحة أكبر للمحادثات المحفوظة على هاتفك"
       ]
     },
     "apks": {
       "arm64-v8a": {
-        "url": "https://github.com/amin-moudjeb/educonnect-releases/releases/download/v2.4.0/educonnect-2.4.0-arm64-v8a.apk",
-        "size": 117834931,
-        "sha256": "56cb72638bb7f95ee0d757ad198cab184944658dd6408935af8291c00a10ac3b"
+        "url": "https://github.com/amin-moudjeb/educonnect-releases/releases/download/v2.4.1/educonnect-2.4.1-arm64-v8a.apk",
+        "size": 117924531,
+        "sha256": "c40d3211f4717673568a18f85f09907b1e2295bd2ef9035379958284b82edc46"
       },
       "armeabi-v7a": {
-        "url": "https://github.com/amin-moudjeb/educonnect-releases/releases/download/v2.4.0/educonnect-2.4.0-armeabi-v7a.apk",
-        "size": 117834931,
-        "sha256": "56cb72638bb7f95ee0d757ad198cab184944658dd6408935af8291c00a10ac3b"
+        "url": "https://github.com/amin-moudjeb/educonnect-releases/releases/download/v2.4.1/educonnect-2.4.1-armeabi-v7a.apk",
+        "size": 117924531,
+        "sha256": "c40d3211f4717673568a18f85f09907b1e2295bd2ef9035379958284b82edc46"
       }
     }
   }
