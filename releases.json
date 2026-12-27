@@ -1,43 +1,40 @@
 {
   "latest": {
-    "version": "2.4.1",
-    "versionCode": 2401,
+    "version": "2.4.4",
+    "versionCode": 2404,
     "minSupported": "2.2.0",
     "mandatory": false,
-    "date": "2026-12-22",
+    "date": "2026-12-27",
     "changes": {
       "en": [
-        "Closing a screen no longer flashes blank",
-        "Chat info keeps its top bar after you visit its Timetable",
-        "Search results open on the right message and stay there",
-        "Sending, replying and Undo are smoother with the keyboard open",
-        "More room for saved chats on your phone"
+        "See your next class or the day’s schedule with two redesigned home screen widgets.",
+        "Meet Taya on the new app icon and watch her paper plane fly over campus when you open EduConnect.",
+        "Open password reset links directly in EduConnect.",
+        "Download a smaller update tailored to your phone."
       ],
       "fr": [
-        "Fermer un écran n'affiche plus de page blanche",
-        "Les infos du chat gardent leur barre du haut après l'emploi du temps",
-        "Les résultats de recherche s'ouvrent sur le bon message et y restent",
-        "Envoyer, répondre et annuler sont plus fluides avec le clavier ouvert",
-        "Plus de place pour les chats enregistrés sur le téléphone"
+        "Affichez votre prochain cours ou le programme de la journée avec les deux widgets d’accueil repensés.",
+        "Retrouvez Taya sur la nouvelle icône et suivez son avion en papier au-dessus du campus à l’ouverture d’EduConnect.",
+        "Ouvrez les liens de réinitialisation du mot de passe directement dans EduConnect.",
+        "Téléchargez une mise à jour plus légère, adaptée à votre téléphone."
       ],
       "ar": [
-        "لم تعد الشاشة تظهر فارغة عند إغلاقها",
-        "يبقى الشريط العلوي في معلومات المحادثة بعد فتح الجدول",
-        "نتائج البحث تفتح على الرسالة الصحيحة وتبقى عليها",
-        "الإرسال والرد والتراجع أكثر سلاسة مع لوحة المفاتيح",
-        "مساحة أكبر للمحادثات المحفوظة على هاتفك"
+        "اعرض حصتك القادمة أو جدول اليوم على الشاشة الرئيسية بفضل التصميم الجديد للأداتين.",
+        "ستجد تايا على أيقونة التطبيق الجديدة، وسترى طائرتها الورقية تحلّق فوق الحرم الجامعي عند فتح EduConnect.",
+        "افتح روابط إعادة تعيين كلمة المرور مباشرة في EduConnect.",
+        "نزّل تحديثًا أصغر حجمًا يناسب هاتفك."
       ]
     },
     "apks": {
       "arm64-v8a": {
-        "url": "https://github.com/amin-moudjeb/educonnect-releases/releases/download/v2.4.1/educonnect-2.4.1-arm64-v8a.apk",
-        "size": 117924531,
-        "sha256": "c40d3211f4717673568a18f85f09907b1e2295bd2ef9035379958284b82edc46"
+        "url": "https://github.com/amin-moudjeb/educonnect-releases/releases/download/v2.4.4/educonnect-2.4.4-arm64-v8a.apk",
+        "size": 79256180,
+        "sha256": "a6e7ff76ca5bc8be96918e3d0b4c476447955125be2ff50738ab8fc217fd1eba"
       },
       "armeabi-v7a": {
-        "url": "https://github.com/amin-moudjeb/educonnect-releases/releases/download/v2.4.1/educonnect-2.4.1-armeabi-v7a.apk",
-        "size": 117924531,
-        "sha256": "c40d3211f4717673568a18f85f09907b1e2295bd2ef9035379958284b82edc46"
+        "url": "https://github.com/amin-moudjeb/educonnect-releases/releases/download/v2.4.4/educonnect-2.4.4-armeabi-v7a.apk",
+        "size": 61773486,
+        "sha256": "d24a711d870960752c777cc29b1ccb56e4f53dea04abf778af589495a2f8b862"
       }
     }
   }
